@@ -17,6 +17,7 @@ Une ligne par tâche (ou par correction importante).
 | 18 decembre 2026| créer la route POST / réserver| 1d6bcdf | 4 | Manevasoa, code en désordre |
 | 18 decembre 2026 | vérification de la réservation pour les noms, menu  | e490e5e | 7 | Manevasoa  |
 | 18 decembre 2026 | vérification de la réservation pour les formats des dates |735c305| 3|Manevasoa  |
+|18 decembre 2026 | annulation des commandes | f28290d | 9 | Manevasoa | 
 
 ## Difficultés rencontrées
 
