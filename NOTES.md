@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A |RANDRIAMANANA Tsiky Manovontsoa | ETU 004847| TsikyManou |
+| Étudiant B | ANDRIAMANDIMBY Manevasoa| ETU 004786 | ManevaSoa0910 |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/TsikyManou/Examen-S3-Cantine
 
 ---
 
@@ -88,9 +88,9 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. Les contrôles du navigateur ne suffisent pas, car un utilisateur peut les contourner ou envoyer directement des données incorrectes au serveur. Il faut donc vérifier les informations en PHP pour garantir que les données enregistrées sont correctes.
+2. Cette règle est appliquée dans la requête SQL de la classe Disponibilite, avec la condition statut = 'confirmee'. Si on oubliait cette condition, les réservations annulées seraient comptabilisées et la cantine pourrait refuser des réservations alors qu'il reste encore des places.
+3. L'ordre fixe permet d'afficher une seule erreur, de manière claire et prévisible. Par exemple, si le nom du client est vide et que la date de début est invalide, R1 s'affiche en premier, car les validations R1 sont effectuées avant R2.
 
 ### Niveau 2
 
